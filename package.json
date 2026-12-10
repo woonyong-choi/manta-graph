@@ -52,7 +52,7 @@
 		"@types/node": "^22.20.3",
 		"esbuild": "0.28.2",
 		"eslint": "^9.39.4",
-		"eslint-plugin-obsidianmd": "^0.4.2",
+		"eslint-plugin-obsidianmd": "^0.6.0",
 		"globals": "^17.12.0",
 		"happy-dom": "20.14.5",
 		"jiti": "^2.6.1",
@@ -60,7 +60,7 @@
 		"obsidian": "^1.13.1",
 		"tsx": "^4.23.13",
 		"typescript": "^5.8.3",
-		"typescript-eslint": "^8.70.0"
+		"typescript-eslint": "^8.75.0"
 	},
 	"dependencies": {
 		"d3-force": "^3.0.0"
